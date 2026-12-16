@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Mini Market Master</title>
+<meta name="claude:search" content="Mini Market Master is a polished 2D supermarket simulator with a 3D-inspired store. Players pick illustrated products from department shelves, bag orders, serve animated customers before patience runs out, earn coins, buy upgrades, unlock departments, collect achievements and daily rewards across 30 levels. Works with mouse and touch and saves locally.">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="app">
+ <div id="top"><button class="ib" data-a="pause" aria-label="Pause">⏸</button>
+  <div class="hud"><span>Level <b id="hLv">-</b></span><span><i class="coin"></i><b id="hCoin">0</b></span><span id="hHeart"></span><span>☺ <b id="hSat">--</b></span></div>
+  <button class="ib" id="bSfx" data-a="sfx" aria-label="Toggle sound effects">🔊</button>
+  <button class="ib" id="bMus" data-a="mus" aria-label="Toggle music">🎵</button></div>
+ <div id="goal"><i id="goalBar"></i><span id="goalTxt"></span></div>
+ <div id="shop"><div class="floor"></div><div class="wall"></div><div class="ceil"><i style="left:6%"></i><i style="left:39%"></i><i style="left:72%"></i></div>
+  <div class="sign">MINI MARKET</div><div id="decor"></div><div id="cust"></div>
+  <div class="counter"><span class="lbl">CHECKOUT</span><div class="reg"></div></div></div>
+ <div id="trayRow"><div id="tray"></div>
+  <button class="btn" data-a="serve">Serve ✔</button><button class="btn alt" data-a="clear" aria-label="Empty bag">✖</button>
+  <button class="btn alt" data-a="cof" aria-label="Coffee break, freezes patience">☕<b id="cfN">0</b></button></div>
+ <div id="shelf"></div>
+ <div id="ov" hidden></div>
+</div>
+<script src="game.js"></script></body></html>
